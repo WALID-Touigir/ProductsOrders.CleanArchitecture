@@ -1,0 +1,46 @@
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAcce.7B45A37F.Up2Date
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\refint\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\DataAccess_Managment\obj\Debug\net8.0\ref\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAcce.7B45A37F.Up2Date
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\refint\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\obj\Debug\net8.0\ref\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\DataAccess_Managment\bin\Debug\net8.0\appsettings.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAcce.7B45A37F.Up2Date
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\refint\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\DataAccess_Managment\obj\Debug\net8.0\ref\DataAccess_Managment.dll

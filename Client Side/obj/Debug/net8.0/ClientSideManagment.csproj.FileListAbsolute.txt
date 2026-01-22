@@ -1,0 +1,28 @@
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\bin\Debug\net8.0\ClientSideManagment.exe
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\bin\Debug\net8.0\ClientSideManagment.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\bin\Debug\net8.0\ClientSideManagment.runtimeconfig.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\bin\Debug\net8.0\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\bin\Debug\net8.0\ClientSideManagment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\refint\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ClientSideManagment.genruntimeconfig.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\ClientSideManagment\obj\Debug\net8.0\ref\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\bin\Debug\net8.0\ClientSideManagment.exe
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\bin\Debug\net8.0\ClientSideManagment.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\bin\Debug\net8.0\ClientSideManagment.runtimeconfig.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\bin\Debug\net8.0\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\bin\Debug\net8.0\ClientSideManagment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\refint\ClientSideManagment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ClientSideManagment.genruntimeconfig.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Client Side\obj\Debug\net8.0\ref\ClientSideManagment.dll
