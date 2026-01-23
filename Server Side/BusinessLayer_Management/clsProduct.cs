@@ -18,36 +18,34 @@ namespace BL_ProductsManagement
              this.ProductID = -1;
             _Mode = enMode.AddNew;
         }
-
-        private clsProduct(clsProductData productData, int productID, string name, double price, int stock)
-        {
-
-            _productData = productData;
-            this.ProductID = productID;
-            this.Name = name;
-            this.Price = price;
-            this.Stock = stock;
-
-            _Mode = enMode.Update;
-
-
-        }
-
         public async Task<List<Product>> GetAllProducts()
         {
             return await _productData.GetAllProducts();
         }
 
-
-        public async Task<clsProduct> GetProductByID(int ID)
+        /// <summary>
+        /// if the Product with the param ID Exist this method update the object info according to it and return true else return false.
+        /// </summary>
+        /// <param name="ID"></param>
+        /// <returns>returns true if the Product exist, else false.</returns>
+        public async Task<bool> GetProductByID(int ID)
         {
             
             Product product = await _productData.GetProductByID(ID);
 
             if (product != null)
-                return new clsProduct(_productData, product.ProductID,product.Name, product.Price, product.Stock);
+            {
+                this.ProductID = product.ProductID;
+                this.Name = product.Name;
+                this.Price = product.Price;
+                this.Stock = product.Stock;
+
+                _Mode = enMode.Update;
+
+                return true;
+            }
             else
-                return null;
+                return false;
         }
 
 

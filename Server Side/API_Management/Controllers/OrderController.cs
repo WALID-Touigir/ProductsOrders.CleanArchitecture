@@ -65,22 +65,22 @@ namespace API_Management.Controllers
                 return BadRequest($"Invalid ID {ID}");
             }
 
-            var order = await _BLorder.GetOrderByID(ID);
+            bool IsFound = await this._BLorder.GetOrderByID(ID);
 
-            if (order != null)
+            if (IsFound)
             {
                 OrderDTO orderDTO = new OrderDTO
                 {
-                    ID = order.Order.ID,
-                    ProductID = order.Order.ProductID,
-                    Quantity = order.Order.Quantity,
-                    OrderDate = order.Order.OrderDate,
+                    ID = _BLorder.Order.ID,
+                    ProductID = _BLorder.Order.ProductID,
+                    Quantity = _BLorder.Order.Quantity,
+                    OrderDate = _BLorder.Order.OrderDate,
                     ProductInfo = new ProductDTO
                     {
-                        ProductID = order.Order.ProductID,
-                        Name = order.Product.Name,
-                        Price = order.Product.Price,
-                        Stock = order.Product.Stock
+                        ProductID = _BLorder.Order.ProductID,
+                        Name = _BLorder.Product.Name,
+                        Price = _BLorder.Product.Price,
+                        Stock = _BLorder.Product.Stock
                     }
 
                 };
@@ -106,11 +106,11 @@ namespace API_Management.Controllers
                 return BadRequest($"Invalid ID {ID}");
             }
             bool result = false;
-            var order = await _BLorder.GetOrderByID(ID);
+            var IsFound = await _BLorder.GetOrderByID(ID);
 
-            if (order != null)
+            if (IsFound)
             {
-                result = await order.Delete();
+                result = await _BLorder.Delete();
                 if (result)
                     return NoContent();
                 else
@@ -175,17 +175,17 @@ namespace API_Management.Controllers
             }
 
 
-            clsOrder UpdatedOrder = await _BLorder.GetOrderByID(ID);
+            bool IsFound = await _BLorder.GetOrderByID(ID);
 
 
-            if (UpdatedOrder == null)
+            if (!IsFound)
                 return NotFound("Order Not Found !");
 
-            UpdatedOrder.Order.ProductID = requestedOrderDTO.ProductID.Value;
-            UpdatedOrder.Order.Quantity = requestedOrderDTO.Quantity.Value;
-            UpdatedOrder.Order.OrderDate = requestedOrderDTO.OrderDate.Value;
+            _BLorder.Order.ProductID = requestedOrderDTO.ProductID.Value;
+            _BLorder.Order.Quantity = requestedOrderDTO.Quantity.Value;
+            _BLorder.Order.OrderDate = requestedOrderDTO.OrderDate.Value;
 
-            if (await UpdatedOrder.Save())
+            if (await _BLorder.Save())
             {
                 return Ok(requestedOrderDTO);
             }

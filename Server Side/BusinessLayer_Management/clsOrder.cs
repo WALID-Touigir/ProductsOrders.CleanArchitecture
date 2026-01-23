@@ -26,17 +26,6 @@ namespace BusinessLayer_Management
             _Mode = enMode.AddNew;
         }
 
-
-        public clsOrder(clsOrderData orderData, OrderWithProductDTO orderInfo)
-        {
-            _orderData = orderData;
-
-            Order = orderInfo.Order;
-            Product = orderInfo.Product;
-
-            _Mode = enMode.Update;
-        }
-
         public async Task<List<OrderWithProductDTO>> GetAllOrdersWithProducts()
         {
             return await _orderData.GetAllOrdersWithProducts();
@@ -46,18 +35,28 @@ namespace BusinessLayer_Management
             return await _orderData.GetAllOrders();
         }
 
-
-        public async Task<clsOrder> GetOrderByID(int ID)
+        /// <summary>
+        /// If the OrderInfo with the param ID Exist this method update the object info according to it and return true, else return false.
+        /// </summary>
+        /// <param name="ID"></param>
+        /// <returns>returns true if the Order exist, else false.</returns>
+        public async Task<bool> GetOrderByID(int ID)
         {
 
-            var orderInfo = await _orderData.GetOrderInfoByID(ID);
+            OrderWithProductDTO orderInfo = await _orderData.GetOrderInfoByID(ID);
 
             if(orderInfo.Order != null && orderInfo.Product != null)
             {
-                return new clsOrder(_orderData, orderInfo);
+                this.Order = orderInfo.Order;
+                this.Product = orderInfo.Product;
+
+                _Mode = enMode.Update;
+                return true;
             }
 
-            return null;
+            _Mode = enMode.AddNew;
+
+            return false;
         }
         private async Task<bool> AddNewOrder()
         {

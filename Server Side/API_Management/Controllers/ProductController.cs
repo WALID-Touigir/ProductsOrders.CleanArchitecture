@@ -48,16 +48,16 @@ namespace API_Management.Controllers
                 return BadRequest($"Invalid ID {ID}");
             }
 
-            var product = await _product.GetProductByID(ID);
+            bool IsFound = await _product.GetProductByID(ID);
             
-            if(product != null)
+            if(IsFound)
             {
                 ProductDTO orderDTO =  new ProductDTO
                 {
-                    ProductID = product.ProductID,
-                    Name = product.Name,
-                    Price = product.Price,
-                    Stock = product.Stock
+                    ProductID = _product.ProductID,
+                    Name =  _product.Name,
+                    Price = _product.Price,
+                    Stock = _product.Stock
                 };
 
                 return Ok(orderDTO);
@@ -80,13 +80,13 @@ namespace API_Management.Controllers
             {
                 return BadRequest($"Invalid ID {ID}");
             }
-            bool result = false;
-            clsProduct product = await _product.GetProductByID(ID);
+            bool IsDeleted = false;
+            bool IsFound = await _product.GetProductByID(ID);
 
-            if (product != null)
+            if (IsFound)
             {
-                result = await product.Delete();
-                if(result) 
+                IsDeleted = await _product.Delete();
+                if(IsDeleted) 
                     return NoContent();
                 else
                     return Conflict("Product cannot be deleted due to business constraints.");
@@ -151,19 +151,19 @@ namespace API_Management.Controllers
             if (product.Price < 0 || product.Stock < 0 || ID < 0)
                 return BadRequest("Invalid product values");
 
-            var _prod = await _product.GetProductByID(ID);
+            var IsFound = await _product.GetProductByID(ID);
 
 
-            if (_prod == null)
+            if (!IsFound)
                 return NotFound("Product Not Found !");
 
-            _prod.Name = product.Name;
-            _prod.Price = product.Price.Value;
-            _prod.Stock = product.Stock.Value;
+            _product.Name = product.Name;
+            _product.Price = product.Price.Value;
+            _product.Stock = product.Stock.Value;
 
 
 
-            if (await _prod.Save())
+            if (await _product.Save())
             {
                 return Ok(product);
             }
@@ -185,17 +185,17 @@ namespace API_Management.Controllers
             if (Stock <0)
                 return BadRequest("Stock data Invalid");
 
-            clsProduct product = await _product.GetProductByID(ID);
+            bool IsFound = await _product.GetProductByID(ID);
 
-            if (product == null)
+            if (!IsFound)
             {
                 return NotFound("Product Not Found !");
 
             }
 
-            product.Stock = Stock;
+            _product.Stock = Stock;
 
-            if (await product.Save())
+            if (await _product.Save())
             {
                 return Ok(true);
             }
