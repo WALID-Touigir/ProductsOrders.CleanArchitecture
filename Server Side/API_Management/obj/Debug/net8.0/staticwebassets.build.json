@@ -1,12 +1,1 @@
-{
-  "Version": 1,
-  "Hash": "VY+RyDWsqg+tM7fMLQk7dCwP6uhS5ckq45aNqEz9OWY=",
-  "Source": "API_Management",
-  "BasePath": "_content/API_Management",
-  "Mode": "Default",
-  "ManifestType": "Build",
-  "ReferencedProjectsConfiguration": [],
-  "DiscoveryPatterns": [],
-  "Assets": [],
-  "Endpoints": []
-}
+{"Version":1,"Hash":"Qm2Ha5NOOShsO9rHad/QTgmORbfS7DmhHA+4xcxty4M=","Source":"API_Management","BasePath":"/","Mode":"Root","ManifestType":"Build","ReferencedProjectsConfiguration":[],"DiscoveryPatterns":[],"Assets":[],"Endpoints":[]}

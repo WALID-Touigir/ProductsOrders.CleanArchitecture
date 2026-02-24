@@ -14,8 +14,8 @@ namespace BusinessLayer_Management
     public class clsOrder : OrderWithProductDTO
     {
         enum enMode { AddNew, Update }
-
         enMode _Mode;
+
         private readonly clsOrderData _orderData;
         private readonly clsProductData _productData;
 
@@ -29,6 +29,10 @@ namespace BusinessLayer_Management
         public async Task<List<OrderWithProductDTO>> GetAllOrdersWithProducts()
         {
             return await _orderData.GetAllOrdersWithProducts();
+        }
+        public async Task<List<OrderWithProductDTO>> GetAllUserOrders(int userID)
+        {
+            return await _orderData.GetAllUserOrders(userID);
         }
         public async Task<List<Order>> GetAllOrders()
         {
@@ -45,7 +49,7 @@ namespace BusinessLayer_Management
 
             OrderWithProductDTO orderInfo = await _orderData.GetOrderInfoByID(ID);
 
-            if(orderInfo.Order != null && orderInfo.Product != null)
+            if(orderInfo!= null && orderInfo.Order != null && orderInfo.Product != null)
             {
                 this.Order = orderInfo.Order;
                 this.Product = orderInfo.Product;
@@ -61,7 +65,7 @@ namespace BusinessLayer_Management
         private async Task<bool> AddNewOrder()
         {
 
-            if (this.Order.ProductID == -1)
+            if (this.Order.ProductID < 0 || this.Order.UserID < 0)
             {
                 return false;
             }
@@ -84,7 +88,7 @@ namespace BusinessLayer_Management
         private async Task<bool> UpdateOrder()
         {
 
-            if (this.Product == null || this.Order.ID == -1 || this.Product.ProductID == -1 || this.Order.ProductID == -1)
+            if (this.Product == null || this.Order.ID == -1 || this.Product.ProductID == -1 || this.Order.ProductID < 0 || this.Order.UserID < 0)
                 return false;
             
 
@@ -101,12 +105,13 @@ namespace BusinessLayer_Management
         private Order GetOrderInfo()
         {
             return new Order
-                {
-                    ID = Order.ID,
-                    ProductID = Order.ProductID,
-                    Quantity = Order.Quantity,
-                    OrderDate = Order.OrderDate
-                };
+            {
+                ID = Order.ID,
+                UserID = Order.UserID,
+                ProductID = Order.ProductID,
+                Quantity = Order.Quantity,
+                OrderDate = Order.OrderDate
+            };
         }
 
         private void ResetDataFromMemory()

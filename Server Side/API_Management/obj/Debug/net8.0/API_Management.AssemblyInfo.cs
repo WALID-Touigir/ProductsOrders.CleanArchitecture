@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("API_Management")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d17c5e5f8edf71728881a22724b482c44b24e1cb")]
 [assembly: System.Reflection.AssemblyProductAttribute("API_Management")]
 [assembly: System.Reflection.AssemblyTitleAttribute("API_Management")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

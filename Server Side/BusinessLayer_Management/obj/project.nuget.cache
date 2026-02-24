@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "b8bM8ETkOeU=",
+  "dgSpecHash": "FW9D2b05ceQ=",
   "success": true,
-  "projectFilePath": "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\BusinessLayer_Management\\BusinessLayer_Management.csproj",
+  "projectFilePath": "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\BusinessLayer_Management\\BusinessLayer_Management.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\walid\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\walid\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",

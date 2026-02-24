@@ -1,10 +1,10 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Data;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using Contract;
+using System.Data;
 using Microsoft.Data.SqlClient;
 
 namespace DataAccess_Managment
@@ -39,6 +39,7 @@ namespace DataAccess_Managment
                                 Order = new Order
                                 {
                                     ID = reader.GetInt32(reader.GetOrdinal("Id")),
+                                    UserID = reader.GetInt32(reader.GetOrdinal("UserId")),
                                     ProductID = reader.GetInt32(reader.GetOrdinal("ProductID")),
                                     Quantity = reader.GetInt32(reader.GetOrdinal("Quantity")),
                                     OrderDate = reader.GetDateTime(reader.GetOrdinal("OrderDate"))
@@ -86,9 +87,63 @@ namespace DataAccess_Managment
                             Orders.Add(new Order
                             {
                                 ID = reader.GetInt32(reader.GetOrdinal("Id")),
+                                UserID = reader.GetInt32(reader.GetOrdinal("UserId")),
                                 ProductID = reader.GetInt32(reader.GetOrdinal("ProductID")),
                                 Quantity = reader.GetInt32(reader.GetOrdinal("Quantity")),
                                 OrderDate = reader.GetDateTime(reader.GetOrdinal("OrderDate"))
+                            });
+                        }
+                    }
+                }
+                ;
+            }
+            catch (Exception ex)
+            {
+                clsLogEvent.LogEvent(ex.Message);
+            }
+
+            return Orders;
+        }
+
+
+        public async Task<List<OrderWithProductDTO>> GetAllUserOrders(int ID)
+        {
+            var Orders = new List<OrderWithProductDTO>();
+            try
+            {
+                using (SqlConnection conn = new SqlConnection(_connectionString))
+                {
+                    using (SqlCommand command = new SqlCommand("SP_GetAllUserOrders", conn))
+                    {
+
+                        command.CommandType = CommandType.StoredProcedure;
+                        command.Parameters.AddWithValue("UserId", ID);
+                        await conn.OpenAsync();
+
+                        SqlDataReader reader = await command.ExecuteReaderAsync();
+
+                        while (await reader.ReadAsync())
+                        {
+                            Orders.Add(new OrderWithProductDTO
+                            {
+                                Order = new Order
+                                {
+                                    ID = reader.GetInt32(reader.GetOrdinal("Id")),
+                                    UserID = reader.GetInt32(reader.GetOrdinal("UserId")),
+                                    ProductID = reader.GetInt32(reader.GetOrdinal("ProductID")),
+                                    Quantity = reader.GetInt32(reader.GetOrdinal("Quantity")),
+                                    OrderDate = reader.GetDateTime(reader.GetOrdinal("OrderDate"))
+                                },
+
+                                Product = new Product
+                                {
+                                    ProductID = reader.GetInt32(reader.GetOrdinal("ProductID")),
+                                    Name = reader.GetString(reader.GetOrdinal("Name")),
+                                    Price = Convert.ToDouble(reader.GetDecimal(reader.GetOrdinal("price"))),
+                                    Stock = reader.GetInt32(reader.GetOrdinal("stock"))
+
+
+                                }
                             });
                         }
                     }
@@ -110,11 +165,11 @@ namespace DataAccess_Managment
             {
                 using (SqlConnection conn = new SqlConnection(_connectionString))
                 {
-                    using (SqlCommand command = new SqlCommand(@"select orders.ID ,ProductID, Quantity, OrderDate, name , price ,stock from orders inner join product on orders.ProductId = Product.ID
-                                where orders.ID = @ID", conn))
+                    using (SqlCommand command = new SqlCommand("SP_GetOrderInfoByID", conn))
                     {
                         command.Parameters.AddWithValue("@ID", ID);
 
+                        command.CommandType = CommandType.StoredProcedure;
                         await conn.OpenAsync();
 
                         SqlDataReader reader = await command.ExecuteReaderAsync();
@@ -126,6 +181,7 @@ namespace DataAccess_Managment
                                         Order = new Order
                                         {
                                             ID = reader.GetInt32(reader.GetOrdinal("Id")),
+                                            UserID = reader.GetInt32(reader.GetOrdinal("UserId")),
                                             ProductID = reader.GetInt32(reader.GetOrdinal("ProductID")),
                                             Quantity = reader.GetInt32(reader.GetOrdinal("Quantity")),
                                             OrderDate = reader.GetDateTime(reader.GetOrdinal("OrderDate"))
@@ -163,8 +219,9 @@ namespace DataAccess_Managment
                     using (SqlCommand command = new SqlCommand("SP_AddNewOrder", conn)) // it use a transaction to reduce stock
                     {
                         command.CommandType = CommandType.StoredProcedure;
-                        
+
                         command.Parameters.AddWithValue("ProductID", orderInfo.ProductID);
+                        command.Parameters.AddWithValue("UserId", orderInfo.UserID);
                         command.Parameters.AddWithValue("Quantity", orderInfo.Quantity);
                         command.Parameters.AddWithValue("OrderDate", orderInfo.OrderDate);
 

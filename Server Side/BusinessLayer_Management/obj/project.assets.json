@@ -2039,11 +2039,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\BusinessLayer_Management\\BusinessLayer_Management.csproj",
+      "projectUniqueName": "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\BusinessLayer_Management\\BusinessLayer_Management.csproj",
       "projectName": "BusinessLayer_Management",
-      "projectPath": "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\BusinessLayer_Management\\BusinessLayer_Management.csproj",
+      "projectPath": "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\BusinessLayer_Management\\BusinessLayer_Management.csproj",
       "packagesPath": "C:\\Users\\walid\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\BusinessLayer_Management\\obj\\",
+      "outputPath": "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\BusinessLayer_Management\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -2058,17 +2058,18 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\Contract\\Contract.csproj": {
-              "projectPath": "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\Contract\\Contract.csproj"
+            "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\Contract\\Contract.csproj": {
+              "projectPath": "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\Contract\\Contract.csproj"
             },
-            "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\DataAccess_Managment\\DataAccess_Managment.csproj": {
-              "projectPath": "C:\\Users\\walid\\OneDrive\\Desktop\\RESTFUL API\\Restful API Console UI\\Server Side\\DataAccess_Managment\\DataAccess_Managment.csproj"
+            "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\DataAccess_Managment\\DataAccess_Managment.csproj": {
+              "projectPath": "C:\\Users\\walid\\OneDrive\\Documents\\GitHub\\ProductsOrders.CleanArchitecture\\Server Side\\DataAccess_Managment\\DataAccess_Managment.csproj"
             }
           }
         }
@@ -2083,7 +2084,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.200"
+      "SdkAnalysisLevel": "10.0.200"
     },
     "frameworks": {
       "net8.0": {
@@ -2118,7 +2119,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.203/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.200-preview.0.26103.119/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
