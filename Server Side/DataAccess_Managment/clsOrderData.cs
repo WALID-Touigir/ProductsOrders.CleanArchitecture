@@ -167,14 +167,14 @@ namespace DataAccess_Managment
                 {
                     using (SqlCommand command = new SqlCommand("SP_GetOrderInfoByID", conn))
                     {
-                        command.Parameters.AddWithValue("@ID", ID);
+                        command.Parameters.Add("@Id", SqlDbType.Int).Value = ID;
 
                         command.CommandType = CommandType.StoredProcedure;
                         await conn.OpenAsync();
 
                         SqlDataReader reader = await command.ExecuteReaderAsync();
 
-                        if (reader.Read())
+                        while( await reader.ReadAsync())
                         {
                             order = new OrderWithProductDTO
                                     {

@@ -14,15 +14,10 @@ namespace ClientSideManagment.Products_httpRequests
     public class ProductApi : IProduct
     {
 
-        static HttpClient productsClient;
-        public ProductApi()
+        static HttpClient _productsClient;
+        public ProductApi(HttpClient http)
         {
-
-            productsClient = new HttpClient();
-
-            productsClient.BaseAddress = new Uri("https://localhost:7265/api/Products/");
-
-
+            _productsClient = http;
         }
 
         public async Task<Result<List<ProductDTO>>> GetAllProducts()
@@ -31,7 +26,7 @@ namespace ClientSideManagment.Products_httpRequests
             var result = new Result<List<ProductDTO>>();
             try
             {
-                var response = await productsClient.GetAsync("All");
+                var response = await _productsClient.GetAsync("All");
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -70,7 +65,7 @@ namespace ClientSideManagment.Products_httpRequests
             try
             {
 
-                var response = await productsClient.PostAsJsonAsync("", product);
+                var response = await _productsClient.PostAsJsonAsync("", product);
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -90,6 +85,13 @@ namespace ClientSideManagment.Products_httpRequests
                     }
 
 
+                }
+                else if (response.StatusCode == System.Net.HttpStatusCode.Forbidden)
+                {
+                    result.Success = false;
+                    result.Data = -1;
+                    result.Message = "Adding Product failed due to Invalid Access";
+                    result.ErrorCode = Result<int>.enErrorCode.Forbidden;
                 }
                 else
                 {
@@ -116,7 +118,7 @@ namespace ClientSideManagment.Products_httpRequests
             Result < ProductDTO > result = new Result<ProductDTO>();
             try
             {
-                var response = await productsClient.GetAsync($"{ID}");
+                var response = await _productsClient.GetAsync($"{ID}");
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -154,7 +156,7 @@ namespace ClientSideManagment.Products_httpRequests
 
             try
             {
-                var response = await productsClient.DeleteAsync($"{ID}");
+                var response = await _productsClient.DeleteAsync($"{ID}");
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -177,6 +179,13 @@ namespace ClientSideManagment.Products_httpRequests
                     result.Message = "Deleting Product failed due to Bad Request";
                     result.ErrorCode = Result<bool>.enErrorCode.ValidationFailed;
                 }
+                else if (response.StatusCode == System.Net.HttpStatusCode.Forbidden)
+                {
+                    result.Success = false;
+                    result.Data = false;
+                    result.Message = "Deleting Product failed due to Invalid Access";
+                    result.ErrorCode = Result<bool>.enErrorCode.Forbidden;
+                }
 
             }
             catch (Exception ex)
@@ -197,7 +206,7 @@ namespace ClientSideManagment.Products_httpRequests
 
             try
             {
-                var response = await productsClient.PutAsJsonAsync<ProductDTO>($"{product.ProductID}",product);
+                var response = await _productsClient.PutAsJsonAsync<ProductDTO>($"{product.ProductID}",product);
 
                 if(response.IsSuccessStatusCode)
                 {
@@ -218,6 +227,13 @@ namespace ClientSideManagment.Products_httpRequests
                     result.Message = "Updating Product failed due to Bad Request";
                     result.ErrorCode = Result<ProductDTO>.enErrorCode.ValidationFailed;
                 }
+                else if (response.StatusCode == System.Net.HttpStatusCode.Forbidden)
+                {
+                    result.Success = false;
+                    result.Data = null;
+                    result.Message = "Updating Product failed due to Invalid Access";
+                    result.ErrorCode = Result<ProductDTO>.enErrorCode.Forbidden;
+                }
 
             }
             catch (Exception ex)
@@ -237,7 +253,7 @@ namespace ClientSideManagment.Products_httpRequests
 
             try
             {
-                var response = await productsClient.PutAsJsonAsync($"{ID}/Stock", Stock );
+                var response = await _productsClient.PutAsJsonAsync($"{ID}/Stock", Stock );
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -259,6 +275,13 @@ namespace ClientSideManagment.Products_httpRequests
                     result.ErrorCode = Result<bool>.enErrorCode.ValidationFailed;
                 }
 
+                else if (response.StatusCode == System.Net.HttpStatusCode.Forbidden)
+                {
+                    result.Success = false;
+                    result.Data = false;
+                    result.Message = "Updating Product Stock failed due to Invalid Access";
+                    result.ErrorCode = Result<bool>.enErrorCode.Forbidden;
+                }
             }
             catch (Exception ex)
             {

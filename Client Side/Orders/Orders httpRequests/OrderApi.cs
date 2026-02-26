@@ -11,24 +11,67 @@ namespace ClientSideManagment.Orders.Orders_httpRequests
     internal class OrderApi : IOrder
     {
 
-        static HttpClient ordersClient;
-        public OrderApi()
+        static HttpClient _ordersClient;
+        public OrderApi(HttpClient http)
         {
 
-            ordersClient = new HttpClient();
-
-            ordersClient.BaseAddress = new Uri("https://localhost:7265/api/Orders/");
+            _ordersClient = http;
 
 
         }
 
         public async Task<Result<List<OrderDTO>>> GetAllOrders()
         {
+            var result = new Result<List<OrderDTO>>();
+
+            try
+            {
+                var response = await _ordersClient.GetAsync("All");
+
+                if (response.IsSuccessStatusCode)
+                {
+                    var data = await response.Content.ReadFromJsonAsync<List<OrderDTO>>();
+
+                    result.Data = data ?? new List<OrderDTO>();
+                    result.Success = true;
+                    result.Message = "Orders Found.";
+                    result.ErrorCode = Result<List<OrderDTO>>.enErrorCode.None;
+                }
+                else if (response.StatusCode == System.Net.HttpStatusCode.NotFound)
+                {
+                    result.Success = false;
+                    result.Message = "No Orders Found.";
+                    result.ErrorCode = Result<List<OrderDTO>>.enErrorCode.NotFound;
+                }
+                else if (response.StatusCode == System.Net.HttpStatusCode.Unauthorized)
+                {
+                    result.Success = false;
+                    result.Message = "Unauthorized.";
+                    result.ErrorCode = Result<List<OrderDTO>>.enErrorCode.Unauthorized;
+                }
+                else
+                {
+                    result.Success = false;
+                    result.Message = $"Server error: {response.StatusCode}";
+                    result.ErrorCode = Result<List<OrderDTO>>.enErrorCode.ServerError;
+                }
+            }
+            catch (Exception ex)
+            {
+                result.Success = false;
+                result.Message = ex.Message;
+                result.ErrorCode = Result<List<OrderDTO>>.enErrorCode.Conflict;
+            }
+
+            return result;
+        }
+        public async Task<Result<List<OrderDTO>>> GetAllMyOrders()
+        {
 
             var result = new Result<List<OrderDTO>>();
             try
             {
-                var response = await ordersClient.GetAsync("All");
+                var response = await _ordersClient.GetAsync("MyOrders");
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -67,7 +110,7 @@ namespace ClientSideManagment.Orders.Orders_httpRequests
             try
             {
 
-                var response = await ordersClient.PostAsJsonAsync("", order);
+                var response = await _ordersClient.PostAsJsonAsync("", order);
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -113,7 +156,7 @@ namespace ClientSideManagment.Orders.Orders_httpRequests
             Result<OrderDTO> result = new Result<OrderDTO>();
             try
             {
-                var response = await ordersClient.GetAsync($"{ID}");
+                var response = await _ordersClient.GetAsync($"{ID}");
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -152,7 +195,7 @@ namespace ClientSideManagment.Orders.Orders_httpRequests
 
             try
             {
-                var response = await ordersClient.DeleteAsync($"{ID}");
+                var response = await _ordersClient.DeleteAsync($"{ID}");
 
                 if (response.IsSuccessStatusCode)
                 {
@@ -195,7 +238,7 @@ namespace ClientSideManagment.Orders.Orders_httpRequests
 
             try
             {
-                var response = await ordersClient.PutAsJsonAsync<OrderDTO>($"{order.ID}", order);
+                var response = await _ordersClient.PutAsJsonAsync<OrderDTO>($"{order.ID}", order);
 
                 if (response.IsSuccessStatusCode)
                 {

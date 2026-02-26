@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClientSideManagment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bcecebefab67367045303b7d40cccc17692f201")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClientSideManagment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClientSideManagment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

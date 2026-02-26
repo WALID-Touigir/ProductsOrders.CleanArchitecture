@@ -8,6 +8,7 @@ using ClientSideManagment.Products;
 using ClientSideManagment.UIHelpers;
 using ClientSideManagment.Orders.Interface;
 using ClientSideManagment.Orders;
+using ClientSideManagment.JWT;
 
 namespace ClientSideManagment.Screens
 {
@@ -20,21 +21,39 @@ namespace ClientSideManagment.Screens
             _OrderApi = orderApi;
         }
 
+        
+        
         public async Task ShowAll()
         {
             ConsoleUI.Header("All Orders");
+
 
             var result = await _OrderApi.GetAllOrders();
 
             if (!result.Success)
             {
                 ConsoleUI.Error(result.Message);
-                return;
             }
-
+            else
             foreach (var order in result.Data)
                 ConsoleUI.PrintOrder(order);
-            ConsoleUI.EnterAKeyToGoBack();
+
+        }
+
+       
+
+        public async Task ShowAllMyOrders()
+        {
+            ConsoleUI.Header("All My Orders");
+
+            var result = await _OrderApi.GetAllMyOrders();
+
+            if (!result.Success)
+            {
+                ConsoleUI.Error(result.Message);
+            } else
+            foreach (var order in result.Data)
+                ConsoleUI.PrintOrder(order);
 
         }
 
@@ -43,10 +62,13 @@ namespace ClientSideManagment.Screens
             Console.Clear();
             ConsoleUI.Header("Add New Order");
 
-            OrderDTO order = ConsoleUI.ReadOrderInfo();
+
+            OrderDTO order = ConsoleUI.ReadNewOrderInfo();
 
             if (!InputReader.Confirm("Are you sure you want to Add This Order ? "))
-                ConsoleUI.EnterAKeyToGoBack();
+            {
+                return;
+            }
 
             var result = await _OrderApi.AddNewOrder(order);
 
@@ -54,13 +76,15 @@ namespace ClientSideManagment.Screens
                 Console.WriteLine("Order Added Successfulyy with ID = "+ result.Data);
             else
                 Console.WriteLine(result.Message);
-            ConsoleUI.EnterAKeyToGoBack();
 
         }
         public async Task UpdateOrder()
         {
             Console.Clear();
             ConsoleUI.Header("Update Order");
+
+            
+
             Result<OrderDTO> order;
             while (true)
             {
@@ -72,21 +96,28 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(order.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
             ConsoleUI.PrintOrder(order.Data);
 
             if (!InputReader.Confirm("\nAre you sure you want to Update This Order ? "))
-                ConsoleUI.EnterAKeyToGoBack();
+                return;
+            
 
             var newOrderInfo = ConsoleUI.ReadOrderInfo();
             newOrderInfo.ID = order.Data.ID.Value;
 
             var result = await _OrderApi.UpdateOrder(newOrderInfo);
 
-            ConsoleUI.ShowResult(result, "Order Updated successfully");
+
+            if(result.Success)
+            {
+                ConsoleUI.ShowResult(result, "Order Updated successfully");
+            }
+            else
+                ConsoleUI.HandleResult<OrderDTO>(result, result.Message);
+
         }
 
         public async Task FindOrder()
@@ -104,20 +135,26 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(order.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
-            ConsoleUI.PrintOrder(order.Data);
 
-            ConsoleUI.EnterAKeyToGoBack();
-      
+            if (order.Success)
+            {
+                ConsoleUI.PrintOrder(order.Data);
+            }
+            else
+                ConsoleUI.HandleResult<OrderDTO>(order, order.Message);
+
         }
 
         public async Task DeleteOrder()
         {
             Console.Clear();
             ConsoleUI.Header("Delete Order");
+
+
+
             Result<OrderDTO> order;
             while (true)
             {
@@ -129,7 +166,6 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(order.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
@@ -137,12 +173,19 @@ namespace ClientSideManagment.Screens
             ConsoleUI.PrintOrder(order.Data);
 
             if (!InputReader.Confirm("\nAre you sure you want to Delete This Order ? "))
-                ConsoleUI.EnterAKeyToGoBack();
+            {
+                return;
+            }
 
             var result = await _OrderApi.DeleteOrder(order.Data.ID.Value);
 
-            ConsoleUI.ShowResult(result, "Order Deleted successfully");
-            ConsoleUI.EnterAKeyToGoBack();
+            if (result.Success)
+            {
+                ConsoleUI.ShowResult(result, "Order Deleted successfully");
+            }
+            else
+                ConsoleUI.HandleResult<bool>(result, result.Message);
+
 
         }
 

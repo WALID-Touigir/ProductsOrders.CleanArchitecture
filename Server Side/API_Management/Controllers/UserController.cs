@@ -7,6 +7,7 @@ using Microsoft.AspNetCore.Mvc;
 namespace API_Management.Controllers
 {
     [Authorize]
+    [Route("api/Users")]
 
     public class UserController : Controller
     {
@@ -24,7 +25,7 @@ namespace API_Management.Controllers
         [ProducesResponseType(StatusCodes.Status404NotFound)]
         [ProducesResponseType(StatusCodes.Status403Forbidden)]
         [Authorize(Roles = "Admin")]
-        public async Task<ActionResult<IEnumerable<OrderDTO>>> GetAllUsers()
+        public async Task<ActionResult<IEnumerable<OrderProductDTO>>> GetAllUsers()
         {
             var users = await _BLuser.GetAllUsers();
 

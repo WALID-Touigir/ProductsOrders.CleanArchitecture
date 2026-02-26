@@ -44,11 +44,11 @@ namespace API_Management.Controllers
         [ProducesResponseType(StatusCodes.Status404NotFound)]
         [ProducesResponseType(StatusCodes.Status403Forbidden)]
         [Authorize(Roles = "Admin")]
-        public async Task<ActionResult<IEnumerable<OrderDTO>>> GetAllOrders()
+        public async Task<ActionResult<IEnumerable<OrderProductDTO>>> GetAllOrders()
         {
             var Orders = await _BLorder.GetAllOrdersWithProducts();
 
-            IEnumerable<OrderDTO> dto = Orders.Select(order => new OrderDTO
+            IEnumerable<OrderProductDTO> dto = Orders.Select(order => new OrderProductDTO
             {
                 ID = order.Order.ID,
                 ProductID = order.Order.ProductID,
@@ -77,7 +77,7 @@ namespace API_Management.Controllers
         [ProducesResponseType(StatusCodes.Status200OK)]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
 
-        public async Task<ActionResult<IEnumerable<OrderDTO>>> GetMyOrders([FromServices] IAuthorizationService authorizationService)
+        public async Task<ActionResult<IEnumerable<OrderProductDTO>>> GetMyOrders([FromServices] IAuthorizationService authorizationService)
         {
             var userId = GetJWTUserID();
             
@@ -90,7 +90,7 @@ namespace API_Management.Controllers
 
 
 
-            IEnumerable<OrderDTO> dto = Orders.Select(order => new OrderDTO
+            IEnumerable<OrderProductDTO> dto = Orders.Select(order => new OrderProductDTO
             {
                 ID = order.Order.ID,
                 UserID = order.Order.UserID,
@@ -120,7 +120,7 @@ namespace API_Management.Controllers
         [ProducesResponseType(StatusCodes.Status400BadRequest)]
         [ProducesResponseType(StatusCodes.Status403Forbidden)]
         [ProducesResponseType(StatusCodes.Status404NotFound)]
-        public async Task<ActionResult<OrderDTO>> GetOrderByID(int ID, [FromServices] IAuthorizationService authorizationService)
+        public async Task<ActionResult<OrderProductDTO>> GetOrderByID(int ID, [FromServices] IAuthorizationService authorizationService)
         {
             if (ID <= 0)
             {
@@ -143,7 +143,7 @@ namespace API_Management.Controllers
                     return StatusCode(403, "Access Forbidden");
                 }
 
-                OrderDTO orderDTO = new OrderDTO
+                OrderProductDTO orderDTO = new OrderProductDTO
                 {
                     ID = _BLorder.Order.ID,
                     ProductID = _BLorder.Order.ProductID,
@@ -188,10 +188,11 @@ namespace API_Management.Controllers
 
                 var success = await authorizationService.AuthorizeAsync(User, _BLorder.Order.UserID, "UserOwnerOrAdmin");
 
+                var userID = GetJWTUserID();
+
                 if (!success.Succeeded)
                 {
-                    _logger.LogInformation("User with UserID : {UserID}, trying to Delete order with OrderID :{OrserID} , that doesn't belong to",
-                    _BLorder.Order.UserID, _BLorder.Order.ID);
+                    _logger.LogInformation("User with UserID : {UserID}, trying to Delete order with OrderID :{OrserID} , that doesn't belong to",userID, ID);
                     return StatusCode(403, "Access Forbidden");
                 }
                     result = await _BLorder.Delete();
@@ -221,7 +222,7 @@ namespace API_Management.Controllers
         public async Task<IActionResult> AddNewOrder([FromBody] OrderDTO Order)
         {
 
-            if (Order == null || Order.ProductInfo == null)
+            if (Order == null )
                 return BadRequest("Order data is required");
 
             if (Order.ProductID <=0)
@@ -231,14 +232,11 @@ namespace API_Management.Controllers
                 return BadRequest("Invalid Order values");
 
 
+            _BLorder.Order.UserID = GetJWTUserID();
             _BLorder.Order.ProductID = Order.ProductID.Value;
             _BLorder.Order.Quantity = Order.Quantity.Value;
             _BLorder.Order.OrderDate = Order.OrderDate.Value;
 
-            _BLorder.Product.ProductID  = Order.ProductInfo.ProductID.Value;
-            _BLorder.Product.Name = Order.ProductInfo.Name;
-            _BLorder.Product.Price = Order.ProductInfo.Price.Value;
-            _BLorder.Product.Stock = Order.ProductInfo.Stock.Value;
 
             if (await _BLorder.Save())
             {

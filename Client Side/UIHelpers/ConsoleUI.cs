@@ -1,10 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using ClientSideManagment.Orders;
 using ClientSideManagment.Products;
-using ClientSideManagment.Orders;
+using ClientSideManagment.User.Models;
 
 namespace ClientSideManagment.UIHelpers
 {
@@ -18,6 +14,11 @@ namespace ClientSideManagment.UIHelpers
             Console.WriteLine("======================================================");
         }
 
+        public static void PrintNoAccess()
+        {
+            Console.WriteLine("You don't have Access.");
+            Console.WriteLine("_______________________________");
+        }
         public static void Error(string message)
         {
             Console.WriteLine($"{message}");
@@ -46,7 +47,15 @@ namespace ClientSideManagment.UIHelpers
             Console.WriteLine($"ProductID: {order.ProductID}");
             Console.WriteLine($"Product Name: {order.ProductInfo.Name}");
             Console.WriteLine($"Quantity: {order.Quantity}");
-            Console.WriteLine($"Date : "+ order.OrderDate.Value.ToString("dd/MM/yyyy - HH:mm:ss"));
+            Console.WriteLine($"Date : " + order.OrderDate.Value.ToString("dd/MM/yyyy - HH:mm:ss"));
+            Console.WriteLine("----------------------------------------");
+        }
+        public static void PrintUser(UserDTO user)
+        {
+            Console.WriteLine("----------------------------------------");
+            Console.WriteLine($"ID: {user.ID}");
+            Console.WriteLine($"UserName: {user.UserName}");
+            Console.WriteLine($"Role: {user.Role}");
             Console.WriteLine("----------------------------------------");
         }
 
@@ -77,6 +86,19 @@ namespace ClientSideManagment.UIHelpers
             return new OrderDTO { ID = OrderID, ProductID = productID, Quantity = quantity, OrderDate = DateTime.UtcNow };
         }
 
+
+        public static OrderDTO ReadNewOrderInfo()
+        {
+            Console.WriteLine("Enter Order Info :");
+            Console.WriteLine("--------------------");
+
+            int productID = InputReader.ReadInt("Enter Product ID : ");
+            int quantity = InputReader.ReadInt("Enter Product Quantity : ");
+            Console.WriteLine("--------------------");
+
+            return new OrderDTO { ID = -1, ProductID = productID, Quantity = quantity, OrderDate = DateTime.UtcNow };
+        }
+
         public static void ShowResult<T>(Result<T> result, string successMessage)
         {
             if (result.Success)
@@ -84,6 +106,45 @@ namespace ClientSideManagment.UIHelpers
             else
                 Error(result.Message);
         }
+
+
+
+        public static void HandleResult<T>(Result<T> result, string successMessage)
+        {
+            if (result.Success)
+            {
+                ConsoleUI.ShowResult(result, successMessage);
+            }
+            else
+            {
+                PrintTheCause(result.ErrorCode.Value);
+            }
+        }
+        public static void PrintTheCause<T>(Result<T>.enErrorCode errorCode)
+        {
+            switch (errorCode)
+            {
+                case Result<T>.enErrorCode.NotFound:
+                    ConsoleUI.Error("Product not found.");
+                    break;
+
+                case Result<T>.enErrorCode.Unauthorized:
+                    ConsoleUI.Error("Unauthorized action.");
+                    break;
+
+                case Result<T>.enErrorCode.ValidationFailed:
+                    ConsoleUI.Error("Invalid product data.");
+                    break;
+
+                case Result<T>.enErrorCode.Forbidden:
+                    ConsoleUI.Error("You Don't have access.");
+                    break;
+                default:
+                    ConsoleUI.Error("Unexpected error occurred.");
+                    break;
+            }
+        }
+
     }
 
 }

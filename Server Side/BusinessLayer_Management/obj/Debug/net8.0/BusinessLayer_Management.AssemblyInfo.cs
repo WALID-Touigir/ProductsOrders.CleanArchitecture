@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BusinessLayer_Management")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d17c5e5f8edf71728881a22724b482c44b24e1cb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2bcecebefab67367045303b7d40cccc17692f201")]
 [assembly: System.Reflection.AssemblyProductAttribute("BusinessLayer_Management")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BusinessLayer_Management")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

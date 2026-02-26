@@ -15,6 +15,7 @@ namespace API_Management.Controllers
 {
 
     [Authorize]
+    [Route("api/Auth")]
     public class AuthController : Controller
     {
         private clsUser _BLuser;

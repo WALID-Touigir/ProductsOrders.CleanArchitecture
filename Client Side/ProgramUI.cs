@@ -1,12 +1,16 @@
 ﻿using System.Diagnostics;
-using ClientSideManagment.Orders;
+using Microsoft.Extensions.DependencyInjection;
 using ClientSideManagment.Orders.Interface;
 using ClientSideManagment.Orders.Orders_httpRequests;
-using ClientSideManagment.Products;
+using Microsoft.Extensions.Http;
 using ClientSideManagment.Products.Interface;
 using ClientSideManagment.Products_httpRequests;
 using ClientSideManagment.Screens;
 using ClientSideManagment.UIHelpers;
+using ClientSideManagment.User.Interface;
+using ClientSideManagment.User.User_httpRequests;
+using ClientSideManagment.UserManagement.Interface;
+using ClientSideManagment.UserManagement;
 
 
 namespace ClientSideManagment
@@ -16,18 +20,74 @@ namespace ClientSideManagment
     {
         static ProductScreen product;
         static OrderScreen order;
+        static UserScreen user;
+        static UserManagmentScreen userManagment;
+
+        static ServiceProvider serviceProvider;
         static async Task Main()
         {
-            IProduct _Product = new ProductApi();
-            IOrder _Order = new OrderApi();
+            await setMiddleWare();
 
+            await startTheApp();
+        }
+
+        private static async Task setMiddleWare()
+        {
+            var services = new ServiceCollection();
+
+            services.AddTransient<AuthHandler>();
+
+            services.AddHttpClient("ApiClient", client =>
+            {
+                client.BaseAddress = new Uri("https://localhost:7265/api/");
+            });
+
+            // Register all APIs with typed HttpClient
+            services.AddHttpClient<IUser, UserApi>(c =>
+                c.BaseAddress = new Uri("https://localhost:7265/api/Auth/"))
+                .AddHttpMessageHandler<AuthHandler>();
+
+            services.AddHttpClient<IProduct, ProductApi>(c =>
+                c.BaseAddress = new Uri("https://localhost:7265/api/Products/"))
+                .AddHttpMessageHandler<AuthHandler>();
+
+            services.AddHttpClient<IOrder, OrderApi>(c =>
+                c.BaseAddress = new Uri("https://localhost:7265/api/Orders/"))
+                .AddHttpMessageHandler<AuthHandler>();
+
+            services.AddHttpClient<IUserManagement, UserManagementApi>(client =>
+            {
+                client.BaseAddress = new Uri("https://localhost:7265/api/Users/");
+            }).AddHttpMessageHandler<AuthHandler>();
+
+
+            // Build DI container
+            serviceProvider = services.BuildServiceProvider();
+
+        }
+
+
+        private static async Task startTheApp()
+        {
+            var _User = serviceProvider.GetRequiredService<IUser>();
+            var _Product = serviceProvider.GetRequiredService<IProduct>();
+            var _Order = serviceProvider.GetRequiredService<IOrder>();
+            var _UserManagent = serviceProvider.GetRequiredService<IUserManagement>();
 
             product = new ProductScreen(_Product);
             order = new OrderScreen(_Order);
+            user = new UserScreen(_User);
+            userManagment = new UserManagmentScreen(_UserManagent);
 
-            await showScreenOptions();
+            await startApp();
+            
         }
 
+        static async Task startApp()
+        {
+            if (await user.login())
+                await showScreenOptions();
+        }
         static async Task showScreenOptions()
         {
             Console.Clear();
@@ -41,6 +101,8 @@ namespace ClientSideManagment
             Console.WriteLine("2) Browse Orders");
             Console.WriteLine("3) Manage Products");
             Console.WriteLine("4) Manage Orders");
+            Console.WriteLine("5) Browse Users");
+            Console.WriteLine("6) Log Out");
             Console.WriteLine("=========================================================================");
             Console.Write("Enter Your Choice : ");
 
@@ -72,12 +134,27 @@ namespace ClientSideManagment
 
                         break;
                     }
+                case 5:
+                    {
+                        await userManagment.ShowAll();
+
+                        break;
+                    } // later add all user managment
+                case 6:
+                    {
+                        await user.Logout();
+
+                        Console.Clear();
+                        await startApp();
+                        return;
+                    }
                 default:
                     {
                         break;
                     }
             }
 
+            ConsoleUI.EnterAKeyToGoBack();
             Console.Clear();
             await showScreenOptions();
 
@@ -144,6 +221,7 @@ namespace ClientSideManagment
                     }
             }
 
+            ConsoleUI.EnterAKeyToGoBack();
             Console.Clear();
             await showScreenOptions();
 
@@ -162,7 +240,8 @@ namespace ClientSideManagment
             Console.WriteLine("2) Update Order");
             Console.WriteLine("3) Delete Order");
             Console.WriteLine("4) Find Order");
-            Console.WriteLine("5) Return Back");
+            Console.WriteLine("5) Browse My Orders");
+            Console.WriteLine("6) Return Back");
             Console.WriteLine("=========================================================================");
             Console.Write("Enter Your Choice : ");
 
@@ -198,6 +277,12 @@ namespace ClientSideManagment
                         await order.FindOrder();
                         break;
                     }
+                case 5: // my orders
+                    {
+                        Console.Clear();
+                        await order.ShowAllMyOrders();
+                        break;
+                    }
                 default:
                     {
                         break;
@@ -205,6 +290,7 @@ namespace ClientSideManagment
             }
 
 
+            ConsoleUI.EnterAKeyToGoBack();
             Console.Clear();
             await showScreenOptions();
         }

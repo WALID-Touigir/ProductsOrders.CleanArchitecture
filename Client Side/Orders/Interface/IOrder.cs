@@ -11,6 +11,7 @@ namespace ClientSideManagment.Orders.Interface
     public interface IOrder
     {
         Task<Result<List<OrderDTO>>> GetAllOrders();
+        Task<Result<List<OrderDTO>>> GetAllMyOrders();
         Task<Result<OrderDTO>> GetOrderByID(int ID);
         Task<Result<int>> AddNewOrder(OrderDTO product);
         Task<Result<OrderDTO>> UpdateOrder(OrderDTO product);

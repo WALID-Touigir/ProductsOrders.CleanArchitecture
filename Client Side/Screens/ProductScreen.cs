@@ -2,12 +2,14 @@
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
+using ClientSideManagment.JWT;
 using ClientSideManagment.Products;
 using ClientSideManagment.Products.Interface;
 using ClientSideManagment.UIHelpers;
 
 namespace ClientSideManagment.Screens
 {
+    
     public class ProductScreen
     {
         private readonly IProduct _productApi;
@@ -29,30 +31,32 @@ namespace ClientSideManagment.Screens
                 return;
             }
 
-            foreach (var p in result.Data)
-                ConsoleUI.PrintProduct(p);
-            ConsoleUI.EnterAKeyToGoBack();
+            foreach (var product in result.Data)
+                ConsoleUI.PrintProduct(product);
         }
 
         public async Task AddNewProduct()
         {
             Console.Clear();
             ConsoleUI.Header("Add New Product");
+            
 
             ProductDTO product = ConsoleUI.ReadProductInfo();
 
             if (!InputReader.Confirm("Are you sure you want to Add This Product ? "))
-                ConsoleUI.EnterAKeyToGoBack();
+                return;
 
             var result = await _productApi.AddNewProduct(product);
-
-            ConsoleUI.ShowResult(result, "Product added successfully");
-            ConsoleUI.EnterAKeyToGoBack();
+            
+            ConsoleUI.HandleResult<int>(result, result.Message);
         }
         public async Task UpdateProduct()
         {
             Console.Clear();
             ConsoleUI.Header("Update Product");
+
+
+
             Result<ProductDTO> product;
             while (true)
             {
@@ -64,22 +68,21 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(product.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
             ConsoleUI.PrintProduct(product.Data);
 
             if (!InputReader.Confirm("\nAre you sure you want to Update This Product ? "))
-               ConsoleUI.EnterAKeyToGoBack();
+                return;
 
             var newProductInfo = ConsoleUI.ReadProductInfo();
             newProductInfo.ProductID = product.Data.ProductID.Value;
 
             var result = await _productApi.UpdateProduct(newProductInfo);
 
-            ConsoleUI.ShowResult(result, "Product Updated successfully");
-            ConsoleUI.EnterAKeyToGoBack();
+            ConsoleUI.HandleResult<ProductDTO>(result, result.Message);
+
 
         }
 
@@ -98,20 +101,21 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(product.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
-            ConsoleUI.PrintProduct(product.Data);
 
-            ConsoleUI.EnterAKeyToGoBack();
-;
+            ConsoleUI.HandleResult<ProductDTO>(product, product.Message);
+
         }
 
         public async Task UpdateProductStock()
         {
             Console.Clear();
             ConsoleUI.Header("Update Product Stock");
+
+            
+
             Result<ProductDTO> product;
             while (true)
             {
@@ -123,21 +127,20 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(product.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
 
             if (!InputReader.Confirm("Are you sure you want to Update Stock of This Product ? "))
-                ConsoleUI.EnterAKeyToGoBack();
+                return;
 
             product.Data.Stock = InputReader.ReadInt("Enter the new Stock : ");
             
 
             var result = await _productApi.UpdateProductStock(product.Data.ProductID.Value, product.Data.Stock.Value);
 
-            ConsoleUI.ShowResult(result, "Stock Updated successfully");
-            ConsoleUI.EnterAKeyToGoBack();
+            ConsoleUI.HandleResult<bool>(result, result.Message);
+
 
         }
 
@@ -145,6 +148,10 @@ namespace ClientSideManagment.Screens
         {
             Console.Clear();
             ConsoleUI.Header("Delete Product");
+
+            
+
+
             Result<ProductDTO> product;
             while (true)
             {
@@ -156,7 +163,6 @@ namespace ClientSideManagment.Screens
                 else
                 {
                     Console.WriteLine(product.Message);
-                    ConsoleUI.EnterAKeyToGoBack();
                     return;
                 }
             }
@@ -164,11 +170,13 @@ namespace ClientSideManagment.Screens
             ConsoleUI.PrintProduct(product.Data);
 
             if (!InputReader.Confirm("\nAre you sure you want to Delete This Product ? "))
-                ConsoleUI.EnterAKeyToGoBack();
+            {
+                return;
+            }
 
             var result = await _productApi.DeleteProduct(product.Data.ProductID.Value);
-            ConsoleUI.ShowResult(result, "Product Deleted successfully");
-            ConsoleUI.EnterAKeyToGoBack();
+
+            ConsoleUI.HandleResult<bool>(result, result.Message);
 
 
         }
