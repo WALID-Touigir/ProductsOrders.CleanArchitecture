@@ -1,116 +1,116 @@
 # 🧠 Products & Orders — Learning by Building
 
-This repository represents a **learning journey**, not just a CRUD project.
+This project represents my journey from writing working code  
+to designing systems with real architecture in mind.
 
-I built this project to move from *theoretical knowledge* to *real software architecture thinking* by intentionally separating responsibilities and rebuilding the system multiple times until the design truly made sense.
-
----
-
-## 🧱 Server Side — From Database to REST API
-
-On the server side, the application is structured into clear layers:
-
-### Data Access Layer (DAL)
-- Handles all database connections and queries
-- Returns data without applying business rules
-
-### Business Logic Layer (BL)
-- Contains validation and business rules
-- References the DAL to retrieve and persist data
-- Keeps logic isolated from storage details
-
-### Contract / DTO Layer
-- Used to exchange objects instead of long parameter lists
-- Makes method calls cleaner, safer, and easier to evolve
-
-This separation helped me understand **why architecture matters**, not just how to write working code.
+It started as a simple RESTful API for learning purposes.  
+Then I rebuilt it in Version 2 to introduce proper security and structured client-server communication.
 
 ---
 
-## 🌐 RESTful API — First Real Hands-On Experience
+## 🧱 Server Side Architecture
 
-This was my **first practical RESTful API** after completing an introductory REST course.
+The backend is structured into clear layers:
 
-The API:
-- Exposes Products and Orders
-- Uses clear request/response models
-- Returns structured results instead of uncontrolled exceptions
+- **DAL** – Handles database access only  
+- **BL** – Contains business rules and validations  
+- **DTO / Contracts** – Clean object exchange between layers  
 
-> ⚠️ **Important Note**  
-> This project does **not** implement authentication, authorization, tokens, caching, or security hardening.  
-> The goal was to apply what I learned in practice, not to build a production-ready system.
+In Version 2, I added:
 
----
+- JWT Authentication
+- Role-Based Authorization (Admin / Customer)
+- HTTPS Redirection
+- CORS Configuration
+- Environment Variable for Secret Key
+- Structured logging with DI
+- Monitoring with Grafana
 
-## ⏱️ Asynchronous Programming — From Avoidance to Understanding
-
-Although I understood async programming conceptually, I used to avoid it because it felt complex.
-
-Through this project, I learned that:
-- `async/await` is natural for I/O and database operations
-- It simplifies flow instead of complicating it
-- It is essential even in Console Applications
-
-Most async behavior happens behind the scenes — but it is there, and it matters.
+The API moved from being just functional  
+to being secure and role-aware.
 
 ---
 
-## 🖥️ Client Side — UI Without Complexity
+### 📂 Server Structure
 
-Even though this is a **Console Application**, the UI is treated as a real layer:
-
-- UI responsibilities are separated into screens
-- Input/output logic is extracted into UI helpers
-- The main entry point remains small and readable
-
-This keeps the UI simple and makes it scalable to other platforms (desktop or web).
+<img width="924" height="762" alt="image" src="https://github.com/user-attachments/assets/69c01b6d-d9ec-47d9-be3b-a1f36903d8ec" />
 
 ---
 
-## 🧩 Interfaces as Contracts
+## 🖥️ Client Side Architecture
 
-Interfaces such as `IProduct` and `IOrder` are used as **contracts** between:
+The client is a Console Application, but designed with clean architecture.
 
-- API client implementations
-- UI layers
+Instead of attaching JWT manually to every request, I implemented:
 
-This approach ensures the UI depends on abstractions, not implementations, making the system easier to maintain, test, and extend.
+- `IHttpClientFactory`
+- Typed HttpClients
+- Custom `DelegatingHandler` (AuthHandler)
+- Centralized JWT injection & refresh logic
+- Dependency Injection configuration
+
+### Request Flow
+
+Screen  
+→ Interface (IUser / IProduct / IOrder / IUserManagement)  
+→ HttpClient  
+→ AuthHandler (adds JWT automatically)  
+→ ASP.NET API  
+→ Response back to Screen  
+
+This keeps:
+
+- UI clean  
+- Token logic centralized  
+- No duplicated headers  
+- Clear separation of concerns  
 
 ---
 
-## 🧠 Why This Project Matters
+### 📂 Client Structure
 
-The system contains only two core domains:
+<img width="994" height="763" alt="image" src="https://github.com/user-attachments/assets/6510c4d2-2423-4219-ab9e-a909bfe6fdbb" />
+
+
+---
+
+## ⏱️ Time & Iteration
+
+Initial Version: 2 days  
+Version 2 Renovation: 2 additional days  
+
+Most of the time was spent redesigning parts of the system  
+after realizing responsibilities were mixed.
+
+That refactoring process was intentional and valuable.
+
+---
+
+## 🚀 Vision
+
+This console client is a foundation.
+
+The next step is to evolve it into a Web Application  
+and enhance monitoring, security, and scalability.
+
+---
+
+## 🎯 Why This Project Matters
+
+The system only manages:
+
 - Products
 - Orders
 
-However, the real value lies in the **architecture**, not the features.
+But the real focus is:
 
-This project helped me shift from:
-> *Writing code that works*  
+- Architecture
+- Security
+- Clean layering
+- Proper HTTP pipeline design
+
+This project reflects my transition from:
+
+Writing code that works  
 to  
-> *Designing software that makes sense*
-
----
-
-## ⏳ Time & Iteration
-
-This project took **two days**.
-
-While that may seem long for a small system, the time included:
-- Learning and understanding concepts
-- Applying them in practice
-- Rebuilding the project twice after mixing responsibilities and increasing complexity
-
-That iteration process was intentional and valuable.
-
----
-
-## ✅ Final Thoughts
-
-This repository represents:
-- Learning by doing
-- Making mistakes and refactoring
-- Understanding **why** things are done, not just **how**
-
-And for me, that is real progress.
+Designing systems that make sense.
