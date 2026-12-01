@@ -8,6 +8,7 @@ build_property.ProjectTypeGuids =
 build_property.InvariantGlobalization = 
 build_property.PlatformNeutralAssembly = 
 build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = DataAccess_Managment
 build_property.ProjectDir = C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\DataAccess_Managment\
