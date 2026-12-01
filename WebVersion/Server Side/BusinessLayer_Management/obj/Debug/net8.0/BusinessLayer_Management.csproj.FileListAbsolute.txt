@@ -1,0 +1,87 @@
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\Business.1780CE61.Up2Date
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\refint\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\obj\Debug\net8.0\ref\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\BusinessLayer_Management\bin\Debug\net8.0\appsettings.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\Business.1780CE61.Up2Date
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\refint\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\BusinessLayer_Management\obj\Debug\net8.0\ref\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.deps.json
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.sourcelink.json
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\Business.1780CE61.Up2Date
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\refint\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\BusinessLayer_Management\obj\Debug\net8.0\ref\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.deps.json
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\Business.1780CE61.Up2Date
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\refint\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\BusinessLayer_Management\obj\Debug\net8.0\ref\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.deps.json
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\bin\Debug\net8.0\DataAccess_Managment.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.AssemblyReference.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\Business.1780CE61.Up2Date
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\refint\BusinessLayer_Management.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\BusinessLayer_Management.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\BusinessLayer_Management\obj\Debug\net8.0\ref\BusinessLayer_Management.dll

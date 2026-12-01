@@ -1,0 +1,131 @@
+
+
+
+.orders-header-btn {
+  background: var(--color-primary);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: var(--radius-button);
+  cursor: pointer;
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.orders-header-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.orders-header-mobileBtn {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .orders-header-btn {
+    display: none;
+  }
+
+  .orders-header-mobileBtn {
+    display: block;
+    width: 50%;
+    background: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    margin: 15px auto 0;
+    border-radius: var(--radius-button);
+    cursor: pointer;
+    font-weight: 600;
+
+    transition: all 0.2s ease;
+  }
+
+}
+
+
+.orders-icon svg {
+  width: 40px;
+  height: 40px;
+}
+
+.iconValue {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+/*========Table     */
+/* =========================
+   ORDERS TABLE - DESKTOP
+========================= */
+
+.orders-table th:nth-child(1),
+.orders-table td:nth-child(1) {
+  width: 10%;
+}
+
+.orders-table th:nth-child(2),
+.orders-table td:nth-child(2) {
+  width: 40%;
+}
+
+.orders-table th:nth-child(3),
+.orders-table td:nth-child(3) {
+  width: 14%;
+}
+
+.orders-table th:nth-child(4),
+.orders-table td:nth-child(4) {
+  width: 19%;
+}
+
+.orders-table th:nth-child(5),
+.orders-table td:nth-child(5) {
+  width: 17%;
+}
+
+
+
+/* =========================
+   MOBILE
+========================= */
+@media (max-width: 768px) {
+
+  .orders-table th:nth-child(1),
+  .orders-table td:nth-child(1) {
+    width: 16%;
+  }
+
+  .orders-table th:nth-child(2),
+  .orders-table td:nth-child(2) {
+    width: 32%;
+  }
+
+  .orders-table th:nth-child(3),
+  .orders-table td:nth-child(3) {
+    width: 17%;
+  }
+
+  .orders-table th:nth-child(4),
+  .orders-table td:nth-child(4) {
+    width: 19%;
+  }
+
+  /* Hide Actions column */
+  .orders-table thead th:nth-child(5),
+  .orders-table tbody td:nth-child(5) {
+    display: none;
+  }
+
+
+}
+
+
+.orders-table th {
+  white-space: normal;
+  word-break: break-word;
+  text-align: left;
+}

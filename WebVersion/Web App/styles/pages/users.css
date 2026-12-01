@@ -1,0 +1,70 @@
+.users-header-top {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: left;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+.users-header-wrapper {
+  padding: 20px;
+}
+
+.users-header-top p{
+font-size: 16px;
+}
+
+.users-card-title {
+  font-size: 15px;
+  color: var(--color-muted);
+  margin-bottom: 6px;
+}
+.users-icon {
+  width: 15%;
+  display: inline-block;
+}
+
+.iconValueContainer
+{
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    gap: 5%;
+}
+
+
+/*=====Users Table */
+
+
+.users-table-wrapper {
+    display: flex;
+    flex-direction: column;
+    /* gap: 10px; */
+}
+
+.table-filters {
+    display: flex;
+    gap: 8px;
+    justify-content: right;
+}
+
+.filter-btn {
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #374151;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease;
+}
+
+.filter-btn:hover {
+    background: #f3f4f6;
+}
+
+.filter-btn.active {
+    background: #2563eb;
+    color: white;
+    border-color:var(--color-submit-button);
+}

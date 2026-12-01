@@ -1,0 +1,67 @@
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\bin\Debug\net8.0\Contract.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\Contract.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\Contract.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\Contract.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\refint\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Contract\obj\Debug\net8.0\ref\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\bin\Debug\net8.0\Contract.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\Contract.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\Contract.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\Contract.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\refint\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Second__FullProject\Contract\obj\Debug\net8.0\ref\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\bin\Debug\net8.0\Contract.deps.json
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\Contract.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\refint\Contract.dll
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\RESTFUL API\Restful API Console UI\Server Side\Contract\obj\Debug\net8.0\ref\Contract.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\bin\Debug\net8.0\Contract.deps.json
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.sourcelink.json
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\refint\Contract.dll
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Documents\GitHub\ProductsOrders.CleanArchitecture\Server Side\Contract\obj\Debug\net8.0\ref\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\bin\Debug\net8.0\Contract.deps.json
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\Contract.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\refint\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\ProductsOrders.CleanArchitecture-main\Server Side\Contract\obj\Debug\net8.0\ref\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\bin\Debug\net8.0\Contract.deps.json
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\bin\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\bin\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\Contract.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfoInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\Contract.AssemblyInfo.cs
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\Contract.csproj.CoreCompileInputs.cache
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\refint\Contract.dll
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\Contract.pdb
+C:\Users\walid\OneDrive\Desktop\Programming Journey\FullStack\Server Side\Contract\obj\Debug\net8.0\ref\Contract.dll

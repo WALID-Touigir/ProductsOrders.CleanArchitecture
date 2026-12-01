@@ -1,0 +1,82 @@
+:root {
+  --color-primary: #00236f;
+  --color-second: #d4e0f8;
+  --color-bg: #ecf2fe;
+  --color-card: #ffffff;
+  --color-text: #111827;
+  --color-muted: #6b7280;
+  --color-error: #ef4444;
+  --color-submit-button: #1d4ed8;
+  --radius-card: 16px;
+  --radius-button: 7px;
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+button:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #001650;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+
+}
+
+
+
+/* =========================
+   BUTTONS
+========================= */
+.modal button {
+  padding: 10px 12px;
+  border-radius: 8px;
+
+  border: none;
+  cursor: pointer;
+
+  font-weight: 500;
+  font-size: 14px;
+
+  transition: 0.2s;
+}
+
+/* Save button */
+.modal button[type="submit"] {
+  background: #2563eb;
+  color: white;
+}
+
+.modal button[type="submit"]:hover {
+  background: #1d4ed8;
+}
+
+/* Cancel button */
+.modal button[type="button"] {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.modal button[type="button"]:hover {
+  background: #e5e7eb;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes modalPop {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

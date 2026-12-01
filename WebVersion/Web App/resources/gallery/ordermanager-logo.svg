@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">OrderManager logo</title>
+  <desc id="desc">A navy rounded-square logo with a white logistics box icon.</desc>
+
+  <rect width="64" height="64" rx="8" fill="#06237F"/>
+
+  <path
+    d="M20 22.5C20 21.1193 21.1193 20 22.5 20H41.5C42.8807 20 44 21.1193 44 22.5V27H20V22.5Z"
+    stroke="white"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M23 27H41V43C41 44.1046 40.1046 45 39 45H25C23.8954 45 23 44.1046 23 43V27Z"
+    stroke="white"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+
+  <path
+    d="M28 34H36"
+    stroke="white"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+</svg>
